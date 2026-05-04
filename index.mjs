@@ -1,7 +1,4 @@
-import module from 'node:module'
 
-// Create channel
-const channel = new MessageChannel()
 
 // Respond to pings
 channel.port1.addEventListener('message', event => {
